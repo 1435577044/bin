@@ -1,0 +1,16 @@
+Origin: 斌源
+Label: 斌源
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm64e iphoneos-arm64 iphoneos-arm
+Components: main
+Description: 斌源 - iOS 越狱软件源
+Date: Thu, 26 Nov 2026 03:41:25 UTC
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e                0 Packages
+ 2de0ae790b3e9e5df63ae6600f4fa489               29 Packages.gz
+ 8dc5aea5b03dff8595f096f9e368e888               32 Packages.xz
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 Packages
+ 4364abb70b26e68e62777462e5e3206b591ba7bcd43b046c9b27f807c0efdd93               29 Packages.gz
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275               32 Packages.xz
