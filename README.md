@@ -1,10 +1,10 @@
-# 斌源（bin）
+# 文武源（bin）
 
 基于 GitHub Pages 的静态 APT 越狱软件源，兼容 Sileo / Zebra / Cydia。
 
 - 源地址：`https://1435577044.github.io/bin/`
 - 仓库名：`bin`
-- 显示名称：斌源
+- 显示名称：文武源
 
 ## 目录说明
 

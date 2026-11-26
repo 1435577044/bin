@@ -1,16 +1,16 @@
-Origin: 斌源
-Label: 斌源
+Origin: 文武源
+Label: 文武源
 Suite: stable
 Codename: stable
 Architectures: iphoneos-arm64e iphoneos-arm64 iphoneos-arm
 Components: main
-Description: 斌源 - iOS 越狱软件源
-Date: Thu, 26 Nov 2026 03:41:25 UTC
+Description: 文武源 - iOS 越狱软件源
+Date: Thu, 26 Nov 2026 03:47:03 UTC
 MD5Sum:
- d41d8cd98f00b204e9800998ecf8427e                0 Packages
- 2de0ae790b3e9e5df63ae6600f4fa489               29 Packages.gz
- 8dc5aea5b03dff8595f096f9e368e888               32 Packages.xz
+ 7c56bc56056ae7c76bd27cce22c1ff1c              747 Packages
+ 7cc7bbde65445f597ab29ee80e2bc45b              586 Packages.gz
+ 4bb083124a1cd8ef58769004d0e4b33d              600 Packages.xz
 SHA256:
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 Packages
- 4364abb70b26e68e62777462e5e3206b591ba7bcd43b046c9b27f807c0efdd93               29 Packages.gz
- 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275               32 Packages.xz
+ 74029a0bf712c2f76a106b6743e69c11dff5350ece7276811f4ce291e70906e1              747 Packages
+ aeb85f7d38451ee286529372551db2be932c013ab70b8ba9bed821ca30b60213              586 Packages.gz
+ f94c75cba68852d2992afb47f2ca38747e42f7d1a00daa1431b8862375ef42d2              600 Packages.xz

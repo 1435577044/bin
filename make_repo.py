@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate a static APT repo index for 斌源 (bin jailbreak source)."""
+"""Generate a static APT repo index for 文武源 (bin jailbreak source)."""
 from __future__ import annotations
 
 import argparse
@@ -73,9 +73,9 @@ def parse_control(text: str) -> list[str]:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dir", default=".", help="repository root")
-    parser.add_argument("--origin", default="斌源")
-    parser.add_argument("--label", default="斌源")
-    parser.add_argument("--description", default="斌源 - iOS 越狱软件源")
+    parser.add_argument("--origin", default="文武源")
+    parser.add_argument("--label", default="文武源")
+    parser.add_argument("--description", default="文武源 - iOS 越狱软件源")
     args = parser.parse_args()
 
     root = Path(args.dir).resolve()
@@ -127,7 +127,7 @@ def main() -> None:
     (root / "Release").write_text(
         "\n".join(release) + "\n", encoding="utf-8", newline="\n"
     )
-    print(f"斌源 indexed: {len(stanzas)} package(s)")
+    print(f"文武源 indexed: {len(stanzas)} package(s)")
 
 
 if __name__ == "__main__":
