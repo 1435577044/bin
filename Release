@@ -5,12 +5,12 @@ Codename: stable
 Architectures: iphoneos-arm64e iphoneos-arm64 iphoneos-arm
 Components: main
 Description: 文武源 - iOS 越狱软件源
-Date: Wed, 23 Dec 2026 02:24:40 UTC
+Date: Wed, 23 Dec 2026 02:57:47 UTC
 MD5Sum:
- 7e8909ac59af70b2880511c1274a68d0             2314 Packages
- fe0d090f10fc6f81fce26d494d2108ef             1357 Packages.gz
- e16fd2158617894f148a22b432876843             1324 Packages.xz
+ 2c2e9f7db401de4ed88c1c00fa1687a9             2864 Packages
+ 1b888696f5da16117276c16569cdbbf0             1598 Packages.gz
+ c0636c0905d98be8ea4e9e3fd9892b85             1536 Packages.xz
 SHA256:
- a41919cbd1321385e7639d37b1d0f9432d64c2af8b7bd252a5e0a1863a222787             2314 Packages
- 0b6c89ee703aa191cd58fadfbc560f21cc8d4be80054e8575a353a900e972eac             1357 Packages.gz
- 5a0422b9a7b438065c70d22b44b69bf60a989ad190e2e11bf3f5ea34655807d7             1324 Packages.xz
+ 76d3805096d79ebe311f0ef89b75a52f54f0cb13b58f8f40d3ef598ae4d54b7c             2864 Packages
+ d33f435af210acb6443bb8bafb1fd08e93404fd94657ab8e96b82c027707b931             1598 Packages.gz
+ f066ee1b81bd8140f209353ff00521ed5cef0cf3a3f89d69c750b7abd83e3596             1536 Packages.xz

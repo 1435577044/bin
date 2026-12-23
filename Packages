@@ -13,6 +13,22 @@ Size: 36748
 MD5sum: d270ec8516a6e6b2262ce338f4e3ded8
 SHA256: 43a749e25109a0785eda1c90f68b51e9756d76cf2732121a14b92f12302df57c
 
+Package: com.jibamao.gaodeclean
+Name: GaodeClean 高德精简
+Description: 高德精简，无设置
+ 修复最新版高德「我的」页底部黑块：遮罩固定为白色
+Maintainer: jibamao
+Author: jibamao
+Section: jibamao-Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 0.9.151+fix2
+Installed-Size: 528
+Filename: debs/com.jibamao.gaodeclean_0.9.151+fix2_iphoneos-arm64e.deb
+Size: 104936
+MD5sum: 231634d6c057e009afcb25091e071512
+SHA256: efef81c2b706f39f209e8aa746273d3ae8407be36176490eeab3216132a757d0
+
 Package: iya.banana.iphoneduoicon
 Name: iPhoneDuoIcon
 Description: Combined battery, Wi-Fi and dual-line cellular status icon.
