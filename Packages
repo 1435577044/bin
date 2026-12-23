@@ -12,3 +12,38 @@ Filename: debs/com.dao.donutbar_1.2.0_iphoneos-arm64e.deb
 Size: 36748
 MD5sum: d270ec8516a6e6b2262ce338f4e3ded8
 SHA256: 43a749e25109a0785eda1c90f68b51e9756d76cf2732121a14b92f12302df57c
+
+Package: iya.banana.iphoneduoicon
+Name: iPhoneDuoIcon
+Description: Combined battery, Wi-Fi and dual-line cellular status icon.
+Maintainer: Banana
+Author: Banana
+Section: Tweaks
+Depends: firmware (>= 16.0), firmware (<< 19.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.singlevpn
+Architecture: iphoneos-arm64e
+Version: 0.1.24
+Installed-Size: 864
+Filename: debs/iya.banana.iphoneduoicon_0.1.24_iphoneos-arm64e.deb
+Size: 145924
+MD5sum: 5a5831c21e65906122dfdc7953fd2f49
+SHA256: 6290d1994da797d029166280d3e57135916b114f27086330f1bd3084377f67c3
+
+Package: xyz.cypwn.insulation
+Maintainer: CyPwn
+Depiction: https://repo.cypwn.xyz/depiction/3655
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3655
+Icon: https://repo.cypwn.xyz/packages/Insulation-Rootless/icon.png
+Name: Insulation
+Description: 解除温控降频，保持简洁。支持命令行切换模式：ins off（系统默认温控）/ ins low（低功耗）/ ins max（满血性能）/ ins status（查看当前模式）。另含翻面自动锁定、隐藏电池维修警告、SmartBatteryAPI 智能充电限制、性能优先（CLPC 配置 + 无限制功耗预算）以及 Battman 硬件信息页。
+Author: be-huge & doimty
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Installed-Size: 2164
+Filename: debs/xyz.cypwn.insulation_1.2.0_iphoneos-arm64_zh.deb
+Size: 349138
+MD5sum: c3917eb3f2e0f09a66c21c63a7b678af
+SHA256: f54af0320c2a861ce42ff52f8858c1be0724d32b40fd5d5911cd6550579eb434
